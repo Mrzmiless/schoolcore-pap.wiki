@@ -1,4 +1,4 @@
-## Server Requirements
+### Server Requirements
 
 > These requiremntes are completly optional if you're not going to deploy this service!
 
@@ -11,6 +11,8 @@
 | Operating System | Ubuntu Server (tested) | Ubuntu Server (LTS) |
 
 > This guide is currently tested only on Ubuntu Server.
+
+## Preparing the Server
 
 ### 1. Prepare the server
 
