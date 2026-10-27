@@ -46,7 +46,7 @@ apt install -y git python3 nodejs npm
 ### 3. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/schoolcore-pap.git
+git clone https://github.com/Mrzmiless/schoolcore-pap.git
 cd schoolcore-pap
 ```
 
