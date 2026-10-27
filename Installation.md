@@ -1,5 +1,7 @@
 ## Server Requirements
 
+> These requiremntes are completly optional if you're not going to deploy this service!
+
 | Component | Minimum | Recommended |
 | --- | --- | --- |
 | CPU | x86_64, 4 cores | x86_64, 6+ cores @ 3.0 GHz or higher |
